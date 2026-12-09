@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Add a Dependabot configuration so the pinned GitHub Actions and the npm lockfile receive update PRs.
+
 ## 0.4.3 — 2026-12-09
 
 - Update the vendored Agent Lanes core to 0.4.3. `vendor/source.json` and `vendor/README.md` now record the upstream commit SHA instead of a tag, which could be moved.
