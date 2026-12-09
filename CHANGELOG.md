@@ -1,7 +1,9 @@
 # Changelog
 
-## Unreleased
+## 0.4.3 — 2026-12-09
 
+- Update the vendored Agent Lanes core to 0.4.3. `vendor/source.json` and `vendor/README.md` now record the upstream commit SHA instead of a tag, which could be moved.
+- `server.json` matches the package version again; it had stayed at 0.4.1.
 - On a Node.js older than 24.8.0 the CLI now stops with a short message naming the required and the running version and how to update, instead of a syntax or import error. The entry file `bin/agent-lanes-mcp.mjs` is a small guard that loads `bin/agent-lanes-mcp-cli.mjs` after the check.
 - Security: the lockfile moves `cross-spawn` to 7.1.2 (GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f: Windows command and argument injection, reached through the MCP SDK) and the dev-only `ws` to 8.23.1 (GHSA-37g9-w4hg-h9qr). Fresh installs of the published package already resolved the patched `cross-spawn`; this clears the repository and CI.
 - Releases publish from `.github/workflows/publish.yml` on a version tag, using npm trusted publishing (OIDC, no stored token) with a provenance attestation.
