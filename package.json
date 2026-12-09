@@ -57,7 +57,7 @@
     "task-scope"
   ],
   "devDependencies": {
-    "@modelcontextprotocol/inspector": "2.13.0",
+    "@modelcontextprotocol/inspector": "2.18.0",
     "ajv": "8.20.0"
   },
   "publishConfig": {
