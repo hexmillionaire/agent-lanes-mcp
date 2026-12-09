@@ -1,12 +1,12 @@
 {
-  "version": "0.4.2",
+  "version": "0.4.3",
   "files": {
     "agent-lanes.mjs": {
-      "source": "https://github.com/hexmillionaire/Agent-Lanes/blob/v0.4.2/src/core.mjs",
-      "sha256": "ff996e75dc3c4cf8e50ef9c2d510eefa3b7849b3b3e426988b66fff4f4d102ce"
+      "source": "https://github.com/hexmillionaire/Agent-Lanes/blob/1b68bef3466cee1e32ea1d1d2d890133c4c5f995/src/core.mjs",
+      "sha256": "46b9ec39855f576fb2a7f8a031ccb17a1c3aefe089c9a37cf7d15184a5f6231b"
     },
     "templates.mjs": {
-      "source": "https://github.com/hexmillionaire/Agent-Lanes/blob/v0.4.2/src/templates.mjs",
+      "source": "https://github.com/hexmillionaire/Agent-Lanes/blob/1b68bef3466cee1e32ea1d1d2d890133c4c5f995/src/templates.mjs",
       "sha256": "6a03bdc071289b90498376b8a3f16b435d698e134c1d4fa61341696938e46881"
     }
   }

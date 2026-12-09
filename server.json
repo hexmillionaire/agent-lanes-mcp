@@ -7,12 +7,12 @@
     "url": "https://github.com/hexmillionaire/agent-lanes-mcp",
     "source": "github"
   },
-  "version": "0.4.1",
+  "version": "0.4.3",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "@hexmillionaire/agent-lanes-mcp",
-      "version": "0.4.1",
+      "version": "0.4.3",
       "transport": {
         "type": "stdio"
       },

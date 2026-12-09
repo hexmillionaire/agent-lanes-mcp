@@ -1,6 +1,6 @@
 {
   "name": "@hexmillionaire/agent-lanes-mcp",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "Read-only MCP server that lets Claude Code, Codex, Cursor and other MCP clients audit coding-task file scopes and fetch handoffs from local Git repos.",
   "mcpName": "io.github.hexmillionaire/agent-lanes-mcp",
   "type": "module",
