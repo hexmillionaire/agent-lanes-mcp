@@ -2,13 +2,15 @@
 
 [![Agent Lanes MCP server](https://mcprush.com/badge/agent-lanes-mcp/card.svg)](https://mcprush.com/to/agent-lanes-mcp?ref=badge)
 
+Also listed on [Serverdex](https://serverdex.io/server/io-github-hexmillionaire-agent-lanes-mcp) and [Skills Hub](https://skills-hub.ai/mcp-servers/io-github-hexmillionaire-agent-lanes-mcp).
+
 Let Claude Code, Codex, or another MCP client inspect task scopes and get fresh handoffs from your local Git repositories.
 
 The server uses the official MCP TypeScript SDK over stdio. All four tools are read-only. Repositories are an explicit startup allowlist; clients use IDs, never arbitrary filesystem paths. No model API keys are needed.
 
 ## Install the current release
 
-Requires Node.js 24.8+ and Git; use a current patched Node 24 or 26 LTS runtime. The commands below target version 0.4.3 when its release is published.
+Requires Node.js 24.8+ and Git; use a current patched Node 24 or 26 LTS runtime. The commands below target version 0.4.3.
 
 ```sh
 npm install -g @hexmillionaire/agent-lanes-mcp@0.4.3
